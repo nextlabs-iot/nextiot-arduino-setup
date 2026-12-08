@@ -1,0 +1,35 @@
+{
+  "key": "nextiot-setup",
+  "name": "NextIoT Setup",
+  "version": "0.6.1",
+  "framework": "arduino",
+  "description": "Device setup without code changes: 'nextiot ...' commands in the Serial Monitor and a phone setup page on the device's own Wi-Fi network. One .bin serves a whole fleet. Needs NextIoT Core.",
+  "platforms": [
+    "esp32",
+    "esp8266",
+    "rp2040-pico-w",
+    "rp2350-pico-2-w",
+    "uno-r4-wifi"
+  ],
+  "dependencies": [
+    {
+      "name": "NextIoT Core",
+      "version": ">=0.6.1",
+      "key": "nextiot-core"
+    }
+  ],
+  "compatibility": {
+    "arduino_esp32": ">=3.0",
+    "arduino_esp8266": ">=3.1",
+    "arduino_pico": ">=6.5",
+    "arduino_renesas_uno": ">=1.6"
+  },
+  "examples": [
+    {
+      "key": "OneFirmwareManyDevices",
+      "title": "One firmware for many devices",
+      "description": "Set each device up over Serial or from a phone; one .bin serves the whole fleet.",
+      "path": "examples/OneFirmwareManyDevices"
+    }
+  ]
+}
