@@ -1,7 +1,7 @@
 {
   "key": "nextiot-setup",
   "name": "NextIoT Setup",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "framework": "arduino",
   "description": "Device setup without code changes: 'nextiot ...' commands in the Serial Monitor and a phone setup page on the device's own Wi-Fi network. One .bin serves a whole fleet. Needs NextIoT Core.",
   "platforms": [
@@ -14,7 +14,7 @@
   "dependencies": [
     {
       "name": "NextIoT Core",
-      "version": ">=0.6.1",
+      "version": ">=0.7.0",
       "key": "nextiot-core"
     }
   ],
