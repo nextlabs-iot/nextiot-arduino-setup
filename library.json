@@ -1,6 +1,6 @@
 {
   "name": "NextIoT Setup",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Set a NextIoT device up over the Serial Monitor or from a phone, without changing its code. Needs NextIoT Core.",
   "keywords": [
     "iot",
