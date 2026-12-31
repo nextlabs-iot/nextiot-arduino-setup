@@ -56,7 +56,9 @@ they share file names, and Arduino would pick one of the two copies.
 
 The setup network opens by itself when the device lacks Wi-Fi or server
 settings, or cannot join its Wi-Fi for a minute; it closes once the device is
-online.
+online. On a device online through the core's `setNetworkCheck()` (Ethernet)
+Wi-Fi stays off: the phone page never opens and `nextiot wifi` is refused;
+the rest of the Serial setup works.
 
 ## Examples
 
